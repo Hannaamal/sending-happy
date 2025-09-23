@@ -1,4 +1,4 @@
-
+/*Header*/
 header {
     background-color: #FFF4E6;
 }
@@ -217,7 +217,7 @@ footer {
         flex-direction: column;
         position: absolute;
         top: 100%;
-        right: 20px;
+        right: 0%;
         background-color: #FFF4E6;
         /* padding: 10px 20px; */
         width: 450px;
@@ -240,7 +240,7 @@ footer {
     }
 
     .content-text h1 {
-        font-size: 40px;
+        font-size: 50px;
         
 
     }
@@ -251,7 +251,7 @@ footer {
     }
 
     .content {
-        margin-top: 40px;
+        margin-top: 30px;
         padding: 20px;
     }
 
@@ -260,11 +260,20 @@ footer {
         height: auto;
         margin-top: 20px;
     }
-
+    .content-text button {
+      display: inline-block;
+      padding: 15px 20px;
+      background: #42C2B2;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-family: myFont2;
+      font-size:  18px;
+      border: none;
+      margin-top: 10px;
+      
+    }
   
-
-
-
     .services{
         margin-top: 210px;
     }
@@ -335,13 +344,13 @@ footer {
         flex-direction: column;
         position: absolute;
         top: 100%;
-        right: 20px;
+        right: 0%;
         background-color: #FFF4E6;
         padding: 10px 20px;
     }
 
     .options {
-        display: block;
+        display: none;
     }
 
     .navlinks.show {
@@ -356,7 +365,7 @@ footer {
     }
 
     .content-text h1 {
-        font-size: 30px;
+        font-size: 50px;
 
     }
 
@@ -450,7 +459,7 @@ footer {
 
 
     .content-text h1 {
-        font-size: 30px;
+        font-size: 60px;
 
     }
 
